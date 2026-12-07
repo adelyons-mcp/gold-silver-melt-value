@@ -1,0 +1,13 @@
+{
+  "name": "gold-silver-melt-value",
+  "version": "1.0.0",
+  "description": "Scrap melt value of gold, silver, platinum and palladium by karat/fineness, weight and spot price. Free, no sign-in. By Adelyons (PawnCounter).",
+  "mcpServers": {
+    "meltvalue": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/meltvalue/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
